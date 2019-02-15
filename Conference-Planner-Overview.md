@@ -1,3 +1,7 @@
+# ConferencePlanner
+GAMS program to optimise conference schedule
+
+
 **Setup:**
 To run the program, put the following files in your GAMS working directory:
 * CP_Algorithm.gms: the algorithm for optimising the conference schedule
